@@ -1,0 +1,8 @@
+{
+  "name": "A La Mode",
+  "description": "Bahrain's leading authorized retailer for watches, fashion jewelry, accessories and leather items, perfumes, gifts, and traditional wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
